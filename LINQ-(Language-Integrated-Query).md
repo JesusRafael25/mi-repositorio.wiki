@@ -1,0 +1,1 @@
+## LINQ es una característica del lenguaje C# que permite realizar consultas a colecciones de datos (como arrays, listas, bases de datos, XML, etc.) de manera similar a cómo se hacen en bases de datos SQL. LINQ introduce una sintaxis declarativa para filtrar, ordenar y proyectar datos.
