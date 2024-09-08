@@ -1,0 +1,1 @@
+## README.md es un archivo de texto que usualmente se encuentra en la raíz de un proyecto (especialmente en repositorios de código como GitHub) y sirve como la primera referencia para cualquiera que quiera entender, contribuir o usar el proyecto.
