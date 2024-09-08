@@ -1,0 +1,1 @@
+El Patrón Fábrica es un patrón de diseño creacional que define una interfaz para crear objetos, pero deja que las subclases decidan qué clase instanciar. Es útil cuando no sabes de antemano qué tipo de objeto necesitas crear.
