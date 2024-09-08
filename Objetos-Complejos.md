@@ -1,0 +1,1 @@
+### Un objeto complejo se refiere a un objeto que está compuesto por otros objetos más simples o primitivos. Este concepto es fundamental en POO, ya que permite modelar sistemas reales y complejos de manera modular y organizada.
