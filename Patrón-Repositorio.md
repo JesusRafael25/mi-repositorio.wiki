@@ -1,0 +1,1 @@
+### El Patrón Repositorio es un patrón de diseño que actúa como un intermediario entre la aplicación y la base de datos. Este patrón encapsula el acceso a los datos y proporciona una interfaz común para interactuar con las distintas fuentes de datos (bases de datos, archivos, etc.). El objetivo es separar la lógica de negocio de la lógica de acceso a datos.
