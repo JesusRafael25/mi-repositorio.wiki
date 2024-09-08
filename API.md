@@ -4,3 +4,10 @@
 * ##### El menú es como la documentación de la API que describe qué puedes hacer y cómo.
 * ##### El camarero es la API, que lleva tu solicitud al sistema correcto (la cocina) y luego te devuelve una respuesta (tu comida).
 #### En términos de software, el "camarero" (API) toma las solicitudes de un programa (por ejemplo, una aplicación móvil), las lleva a otro sistema (como un servidor) que realiza alguna acción o devuelve datos, y luego entrega esos datos de vuelta al programa que los solicitó.
+
+
+### Tipos de APIs
+#### Existen varios tipos de APIs, pero algunos de los más comunes incluyen:
+* ##### APIs de Web: Estas permiten que las aplicaciones web se comuniquen entre sí a través de la red. Por ejemplo, una API de clima puede permitir que una aplicación móvil obtenga la información meteorológica de un servicio remoto.
+* ##### APIs de Sistema Operativo: Estas permiten que las aplicaciones interactúen con el sistema operativo. Por ejemplo, una aplicación puede usar una API para acceder al sistema de archivos del dispositivo.
+* ##### APIs de Biblioteca: Estas permiten que los programas accedan a funciones y servicios en bibliotecas de software.
