@@ -1,0 +1,1 @@
+## Entity Framework (EF) es un ORM completo desarrollado por Microsoft para .NET. Permite a los desarrolladores interactuar con bases de datos usando objetos de C# en lugar de escribir directamente consultas SQL. EF proporciona una forma de trabajar con bases de datos mediante modelos basados en objetos y es capaz de generar y ejecutar consultas SQL automáticamente.
