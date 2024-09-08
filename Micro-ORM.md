@@ -1,0 +1,1 @@
+Micro ORM es una versión más ligera y sencilla de un ORM. Los Micro ORM están diseñados para ser más rápidos y ofrecer menos abstracción que los ORMs completos. Se centran en proporcionar un mapeo eficiente de las consultas SQL a objetos, sin imponer todas las funcionalidades adicionales que tienen los ORMs tradicionales.
