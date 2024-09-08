@@ -1,0 +1,1 @@
+## Dapper es un Micro ORM para .NET que ofrece un equilibrio entre eficiencia y simplicidad. A diferencia de Entity Framework, Dapper no proporciona un mapeo automático de tablas, relaciones o una API de alto nivel, sino que se centra en ejecutar consultas SQL de manera muy eficiente y mapearlas a objetos C#.
