@@ -1,0 +1,1 @@
+ORM es una técnica de programación que permite mapear objetos de un lenguaje de programación orientado a objetos a una base de datos relacional. En lugar de escribir consultas SQL para interactuar con la base de datos, los desarrolladores usan un ORM para manipular datos como si fueran objetos en su código, y el ORM se encarga de generar las consultas SQL necesarias.
